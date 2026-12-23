@@ -23,7 +23,7 @@ Treść (przykład dla logowania do Medfile):
   "aud": "<authDomain>/api/auth/v1/token",
   "sub": "login::<UUID użytkownika>::<appDomain>",
   "iat": 1798016400,
-  "exp": 1798018200
+  "exp": 1798016520
 }
 ```
 
@@ -35,7 +35,7 @@ Wszystkie pola są wymagane.
 | `aud` | Adres, pod który wysyłany jest token, **bez** `https://`. |
 | `sub` | Trzy części rozdzielone znakami `::`: słowo `login`, UUID użytkownika i domena systemu docelowego **bez** `https://`. |
 | `iat` | Czas utworzenia tokenu, Unix timestamp w sekundach. |
-| `exp` | Czas wygaśnięcia tokenu, Unix timestamp w sekundach. Zalecamy krótki czas, np. 30 minut od `iat`. |
+| `exp` | Czas wygaśnięcia tokenu, Unix timestamp w sekundach. Zalecamy 2 minuty od `iat`. |
 
 ### Kogo loguje token
 

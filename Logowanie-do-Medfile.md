@@ -77,7 +77,7 @@ $masterToken = (new Builder(new JoseEncoder(), ChainedFormatter::withUnixTimesta
     ->permittedFor("{$authDomain}/api/auth/v1/token")
     ->relatedTo("login::{$userUuid}::{$appDomain}")
     ->issuedAt($now)
-    ->expiresAt($now->modify('+30 minutes'))
+    ->expiresAt($now->modify('+2 minutes'))
     ->getToken(new Sha256(), InMemory::file('/bezpieczny/katalog/private_key.pem'))
     ->toString();
 
