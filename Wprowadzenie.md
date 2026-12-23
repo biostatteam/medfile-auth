@@ -53,7 +53,7 @@ Klucz publiczny wgrywa się do Medfile jeden raz. Kroki 1–4 powtarzają się p
 
 **Środowisko produkcyjne.** Potrzebne są:
 
-- aktywna usługa **Auth Service API** na koncie Medfile. Usługę można kupić w Marketplace (pod nazwą „API FHIR Własna autoryzacja”) albo poprosić o jej włączenie pod adresem integracja@medfile.pl,
+- aktywna usługa **Auth Service API** na koncie Medfile. Usługę można kupić w Marketplace (pod nazwą „API FHIR Własna autoryzacja”),
 - stały adres IP, z którego Państwa serwer łączy się z Auth Service. Adresy IP proszę przesłać na integracja@medfile.pl.
 
 ## Klucz publiczny
